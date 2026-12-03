@@ -158,13 +158,14 @@ LibMoEv2/
 If this repository supports your research, please cite:
 
 ```
-@misc{nguyen2025libmoelibrarycomprehensivebenchmarking,
-      title={LIBMoE: A Library for comprehensive benchmarking Mixture of Experts in Large Language Models}, 
-      author={Nam V. Nguyen and Thong T. Doan and Luong Tran and Van Nguyen and Quang Pham},
-      year={2025},
-      eprint={2411.00918},
-      archivePrefix={arXiv},
-      primaryClass={cs.CL},
-      url={https://arxiv.org/abs/2411.00918}, 
+@article{
+  nguyen2026libmoe,
+  title={LibMoE: A Library for Comprehensive Research on Mixture of Experts in Large Language Models},
+  author={Nam V. Nguyen and Thong T. Doan and Luong Tran and Van Nguyen and Quang Pham},
+  journal={Transactions on Machine Learning Research},
+  issn={2835-8856},
+  year={2026},
+  url={https://openreview.net/forum?id=PB2ju8tq0n},
+  note={}
 }
 ```
